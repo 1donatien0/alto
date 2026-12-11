@@ -4,6 +4,7 @@
     "description": "Installation et configuration d'Android Studio, création d'appareils virtuels et première application Android.",
     "pages": [
         "introduction",
-        "installation"
+        "installation",
+        "premier-projet"
     ]
 }
