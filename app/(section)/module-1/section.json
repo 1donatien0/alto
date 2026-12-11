@@ -3,6 +3,7 @@
     "title": "Android Studio et premier projet",
     "description": "Installation et configuration d'Android Studio, création d'appareils virtuels et première application Android.",
     "pages": [
-        "introduction"
+        "introduction",
+        "installation"
     ]
 }
