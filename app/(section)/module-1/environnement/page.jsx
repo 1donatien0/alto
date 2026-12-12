@@ -41,7 +41,7 @@ export default function Page() {
                     décrivent la configuration de la compilation.
                 </li>
                 <li>
-                    Le panneau <strong>TODO</strong> liste tous les commentaires <IC>// TODO</IC> de votre code, ce qui permet de
+                    Le panneau <strong>TODO</strong> liste tous les commentaires <IC>{'// TODO'}</IC> de votre code, ce qui permet de
                     retrouver rapidement ce qu'il reste à faire.
                 </li>
             </ul>
