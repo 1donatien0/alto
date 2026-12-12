@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Le langage Kotlin",
+    "description": "Variables, types optionnels, structures de contrôle, fonctions, lambdas et classes en Kotlin.",
+    "pages": [
+        "introduction"
+    ]
+}
