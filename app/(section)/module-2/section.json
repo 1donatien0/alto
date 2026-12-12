@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Cycle de vie d'une activité",
+    "description": "Les états par lesquels passe une activité, la journalisation avec Logcat ainsi que la sauvegarde et la restauration de l'état lors d'une rotation.",
+    "pages": [
+        "architecture"
+    ]
+}
