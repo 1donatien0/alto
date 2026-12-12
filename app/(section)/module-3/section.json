@@ -4,6 +4,7 @@
     "description": "Variables, types optionnels, structures de contrôle, fonctions, lambdas et classes en Kotlin.",
     "pages": [
         "introduction",
-        "variables"
+        "variables",
+        "optionnels"
     ]
 }
