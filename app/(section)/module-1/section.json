@@ -5,6 +5,7 @@
     "pages": [
         "introduction",
         "installation",
-        "premier-projet"
+        "premier-projet",
+        "environnement"
     ]
 }
