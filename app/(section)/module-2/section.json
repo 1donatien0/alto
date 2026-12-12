@@ -5,6 +5,7 @@
     "pages": [
         "architecture",
         "anatomie",
-        "cycle-de-vie"
+        "cycle-de-vie",
+        "logcat"
     ]
 }
