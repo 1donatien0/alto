@@ -5,6 +5,7 @@
     "pages": [
         "introduction",
         "variables",
-        "optionnels"
+        "optionnels",
+        "controle"
     ]
 }
