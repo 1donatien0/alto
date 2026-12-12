@@ -16,7 +16,7 @@ const vs = Object.fromEntries(Object.entries(vsBase).map(([cle, style]) => [
 
 const appConfig = {
     // À ajuster selon le compte GitHub qui hébergera le site
-    domain: 'https://1donatien0.github.io/dev-android',
+    domain: 'https://1donatien0.github.io/alto',
     title: 'Développement Android',
     description: 'Ce cours vous initie au développement d\'applications mobiles natives pour Android avec Android Studio et le langage Kotlin. Module par module, vous apprendrez à concevoir des interfaces avec les vues et les layouts XML, à gérer le cycle de vie des activités, à réagir aux actions de l\'utilisateur, à afficher des listes de données et à naviguer entre les écrans. Chaque module se termine par une évaluation formative qui vous permet de vérifier vos acquis avant de passer à la suite.',
     sectionName: 'module',
