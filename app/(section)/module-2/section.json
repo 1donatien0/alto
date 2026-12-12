@@ -6,6 +6,7 @@
         "architecture",
         "anatomie",
         "cycle-de-vie",
-        "logcat"
+        "logcat",
+        "sauvegarde-etat"
     ]
 }
