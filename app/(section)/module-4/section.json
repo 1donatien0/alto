@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Layouts et ConstraintLayout",
+    "description": "Les vues, les groupes de vues et les stratégies de disposition des widgets, en particulier le ConstraintLayout.",
+    "pages": [
+        "vues-et-layouts"
+    ]
+}
