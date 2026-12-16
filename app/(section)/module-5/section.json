@@ -4,6 +4,7 @@
     "description": "Réagir aux interactions de l'utilisateur avec les widgets et utiliser les liaisons de vue.",
     "pages": [
         "attribut-onclick",
-        "ecouteurs"
+        "ecouteurs",
+        "liaison-de-vue"
     ]
 }
