@@ -5,6 +5,7 @@
     "pages": [
         "vues-et-layouts",
         "constraintlayout",
-        "exemple-complet"
+        "exemple-complet",
+        "ef-04"
     ]
 }
