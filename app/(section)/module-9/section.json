@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "ListView personnalisé: les pokémons",
+    "description": "Afficher une liste de Pokémons avec un layout d'item personnalisé et un adaptateur sur mesure.",
+    "pages": [
+        "adaptateur-personnalise"
+    ]
+}
