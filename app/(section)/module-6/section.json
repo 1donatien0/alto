@@ -4,6 +4,7 @@
     "description": "Menu d'options, FloatingActionButton, Snackbar et Toast.",
     "pages": [
         "menu-options",
-        "material-design"
+        "material-design",
+        "ef-06"
     ]
 }
