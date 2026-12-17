@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Listes avec ListView",
+    "description": "Afficher une liste d'items sélectionnables à l'aide d'un ListView et d'un adaptateur.",
+    "pages": [
+        "listview-et-adaptateurs"
+    ]
+}
