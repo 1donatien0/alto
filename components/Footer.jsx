@@ -19,6 +19,7 @@ export default function Footer() {
         <div className={styles.text}>
             <p>© Collège La Cité {new Date().getFullYear()}</p>
             <p className={styles.credits}>Développé par Donatien Byakombe</p>
+            <p className={styles.credits}>Gabarit fait par Jonathan Wilkie | Design par Catherine Wilkie</p>
             <p className={styles.credits}>Contenu adapté des cours de Manel Sorba et Marco Lavoie</p>
             <p className={styles.credits}>Livre de référence: Neil Smyth, <em>Android Studio Meerkat Essentials – Kotlin Edition</em>, Payload Media, 2025</p>
         </div>
