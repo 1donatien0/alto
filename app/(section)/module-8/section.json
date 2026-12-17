@@ -3,6 +3,7 @@
     "title": "ListView personnalisé: le blackjack",
     "description": "Afficher des images de cartes dans un ListView grâce à un adaptateur personnalisé, puis programmer une partie de blackjack.",
     "pages": [
-        "cartes-en-images"
+        "cartes-en-images",
+        "blackjack"
     ]
 }
