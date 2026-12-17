@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Menus et Material Design",
+    "description": "Menu d'options, FloatingActionButton, Snackbar et Toast.",
+    "pages": [
+        "menu-options"
+    ]
+}
