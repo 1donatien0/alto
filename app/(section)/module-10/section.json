@@ -4,6 +4,7 @@
     "description": "Les intentions implicites et explicites pour naviguer entre les activités et faire appel à d'autres applications.",
     "pages": [
         "intentions-implicites",
-        "intentions-explicites"
+        "intentions-explicites",
+        "ef-10"
     ]
 }
