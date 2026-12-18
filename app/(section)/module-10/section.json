@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Intentions",
+    "description": "Les intentions implicites et explicites pour naviguer entre les activités et faire appel à d'autres applications.",
+    "pages": [
+        "intentions-implicites"
+    ]
+}
